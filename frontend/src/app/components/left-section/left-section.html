@@ -1,0 +1,106 @@
+<div class="pd">
+    <div class="row px-0">
+
+        <div class="row no-gutters align-items-center header-block">
+            <div class="col-5 px-0 text-wrapper">
+                <div class="text-1" id="name">NOEL TAYLOR</div>
+                <div class="text-2" id="job">GRAPHIC & WEB DESIGNER</div>
+            </div>
+            <div class="col-7 px-0">
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=300&h=350" alt="Profile" class="img">
+            </div>
+        </div>
+
+        <div style="padding-top: 50px">
+            <div class="row px-0 about-toggle">
+                <div class="col-2 px-0">
+                    <div class="top-icon timeline">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                </div>
+                <div class="col-10 px-0">
+                    <span class="text-3">ABOUT ME</span>
+                    <i class="fa-solid fa-chevron-up ms-3 arrow-icon"></i>
+                </div>
+            </div>
+            <br>
+            <div class="about-content open">
+                <br>
+                <p class="text-4">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s...</p>
+                <br>
+                <p class="text-4">It has survived not only five centuries, but the leap into electronic typesetting unchanged.</p>
+            </div>
+        </div>
+
+        <div class="row" style="padding-top: 30px">
+            <div class="col-2 px-0">
+                <div class="timeline">
+                    <div class="top-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="line"></div>
+                    <div class="dot"></div>
+                    <div class="dot-2"></div>
+                </div>
+            </div>
+            <div class="col-10 px-0">
+                <div class="text-3">EDUCATION</div>
+                <br>
+                <div>
+                    <div class="text-5">STANFORD UNIVERSITY</div>
+                    <div class="text-6">MASTER DEGREE GRADUATE</div>
+                    <div class="text-7">2011 - 2013</div>
+                </div>
+                <br>
+                <div>
+                    <div class="text-5">UNIVERSITY OF CHICAGO</div>
+                    <div class="text-6">BACHELOR DEGREE GRADUATE</div>
+                    <div class="text-7">2007 - 2010</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="pd-top">
+            <div class="row px-0">
+                <div class="col-2 px-0">
+                    <div class="top-icon timeline"><i class="fa-solid fa-gear"></i></div>
+                </div>
+                <div class="col-10 px-0">
+                    <span class="text-3">SKILLS</span>
+                </div>
+            </div>
+            <br>
+
+            <div class="row px-0" style="padding-left: 20px !important;">
+                @for (skill of skillsList; track skill.id) {
+                    <div class="col-6 mb-3">
+                        <div class="d-flex justify-content-between align-items-center pe-3">
+                            <span class="text-8">{{ skill.name }}</span>
+                            <div class="rating">
+                                @for (star of getStarsArray(); track $index) {
+                                    <div class="star" [class.filled]="$index < skill.rating"></div>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                } @empty {
+                    <p class="text-8" style="padding-left: 20px;">Завантаження навичок з сервера (або список порожній)...</p>
+                }
+
+                <div class="col-12 mt-4 pe-4">
+                    <form [formGroup]="skillForm" (ngSubmit)="onSubmit()" class="d-flex flex-column gap-2" style="background: rgba(0,0,0,0.2); padding: 15px; border-radius: 8px;">
+                        <input type="text" formControlName="name" class="form-control form-control-sm text-white" style="background: #283439; border: 1px solid #02c5dc;" placeholder="Назва навички (напр. Angular)">
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="text-8">Рейтинг (1-5):</span>
+                            <input type="number" formControlName="rating" class="form-control form-control-sm text-white text-center" style="background: #283439; border: 1px solid #02c5dc; width: 60px;" min="1" max="5">
+                        </div>
+
+                        <button type="submit" class="btn btn-sm mt-2 w-100" style="background-color: #02c5dc; color: #283439; font-weight: bold;" [disabled]="skillForm.invalid">
+                            ДОДАТИ
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>

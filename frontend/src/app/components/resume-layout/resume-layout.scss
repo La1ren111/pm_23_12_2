@@ -1,0 +1,20 @@
+// Налаштування головної картки резюме
+.container {
+  background: #ffffff;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25), 0 10px 22px rgba(0, 0, 0, 0.12);
+  max-width: 1400px;
+  width: 90%;
+  margin: 40px auto;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+// Темний фон для лівої колонки
+.bg {
+  background-color: #283439;
+}
+
+// Висота колонок (щоб вони були однакові)
+.hei {
+  min-height: 1450px;
+}
