@@ -21,7 +21,7 @@ $gray: #728086;
 .text-wrapper { display: flex; justify-content: flex-start; align-items: center; height: 100%; }
 .text-1 { @include vertical-text(50px, 700, 2px); margin-bottom: 20px; margin-top: 15px; }
 .text-2 { @include vertical-text(18px, 400, 5px); margin-top: -30px; }
-.img { @include size(300px, 350px); object-fit: cover; border: 6px solid $white; margin-left: -10px; max-width: 110%; display: block; }
+.img { @include size(300px, 350px); object-fit: cover; margin-left: -10px; max-width: 110%; display: block; }
 .text-3 { font-size: 28px; text-transform: uppercase; color: $white; font-weight: 600; }
 .text-4 { font-size: 16px; line-height: 23px; color: $white; font-weight: 300; text-align: justify; max-width: 350px; }
 .text-5 { font-size: 18px; text-transform: uppercase; color: $white; font-weight: 600; }

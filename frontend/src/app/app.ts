@@ -1,13 +1,10 @@
 import { Component } from '@angular/core';
-import { ResumeLayout } from './components/resume-layout/resume-layout';
+import { RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [ResumeLayout], // залишили тільки наш макет
-  template: `<app-resume-layout></app-resume-layout>`,
-  styleUrl: './app.scss'
+  imports: [RouterOutlet],
+  template: '<router-outlet></router-outlet>'
 })
-export class App { // Змінили назву з AppComponent на App
-  title = 'frontend';
-}
+export class AppComponent {}

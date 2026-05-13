@@ -1,9 +1,14 @@
-<div class="container">
-    <div class="row px-0">
-        <div class="col-6 px-0 bg hei">
+<div class="page-wrapper">
+    <div class="top-bar">
+        <button (click)="logout()" class="logout-btn">ВИЙТИ З АКАУНТА</button>
+    </div>
+
+    <div class="resume-box">
+        <div class="left-side">
             <app-left-section></app-left-section>
         </div>
-        <div class="col-6 px-0 hei">
+
+        <div class="right-side">
             <app-right-section></app-right-section>
         </div>
     </div>
